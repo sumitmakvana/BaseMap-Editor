@@ -1,0 +1,9 @@
+{
+  "name": "Terra Cognita Map Editor",
+  "short_name": "Terra Cognita",
+  "description": "Controlled map style editor",
+  "start_url": ".",
+  "display": "browser",
+  "background_color": "#1c1f24",
+  "theme_color": "#1c1f24"
+}
